@@ -1,0 +1,373 @@
+{
+  "hqOptions": [
+    "Argentina",
+    "Colombia",
+    "Finland",
+    "France",
+    "Germany",
+    "Greece",
+    "Mexico",
+    "Portugal",
+    "Spain",
+    "USA",
+    "United Kingdom"
+  ],
+  "verticalOptions": [
+    "B2B Saas",
+    "Consumer Tech",
+    "Fintech",
+    "Gaming",
+    "HR Tech",
+    "Health Tech",
+    "Legal tech",
+    "Marketplace",
+    "Prop Tech",
+    "Software Tools"
+  ],
+  "companies": [
+    {
+      "id": "2057",
+      "title": "1TK",
+      "description": "A game studio creating thought-provoking experiences\u2014games you play by thinking and keep thinking about when you\u2019re not playing.",
+      "href": "https://www.1tk.gg/",
+      "img": "/assets/2025/01/1tk-b.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Gaming"
+      ]
+    },
+    {
+      "id": "5626",
+      "title": "Aurora",
+      "description": "An AI lifestyle manager that acts before you ask, backed by a network of human experts and providers.",
+      "href": "https://joinaurora.co/",
+      "img": "/assets/2025/04/Aurora-Website.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "1982",
+      "title": "BePresent",
+      "description": "An app that helps people cut their screen time, together with friends.",
+      "href": "https://www.bepresentapp.com",
+      "img": "/assets/2025/01/bepresent.png",
+      "hq": [
+        "USA"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "5835",
+      "title": "Canopy",
+      "description": "AI-native compliance platform for regulated industries.",
+      "href": "https://www.buildmycanopy.com/",
+      "img": "/assets/2026/07/ChatGPT-Image-Jul-6-2026-10_56_08-AM.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "B2B Saas",
+        "Legal tech"
+      ]
+    },
+    {
+      "id": "1983",
+      "title": "Capably",
+      "description": "Capably is an Enterprise AI Platform helping companies transition to the Artificial Intelligence era",
+      "href": "https://www.capably.ai",
+      "img": "/assets/2025/01/capably.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Software Tools"
+      ]
+    },
+    {
+      "id": "5717",
+      "title": "Centinel",
+      "description": "Keep your books that to date, every day thanks to Centinel\u2019s technology",
+      "href": "https://www.centinel.finance/",
+      "img": "/assets/2025/04/Untitled-design-1.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "2049",
+      "title": "Cosmic Lounge",
+      "description": "Cosmic Lounge is a mobile free-to-play puzzle games startup based in Helsinki and Stockholm.",
+      "href": "https://cosmiclounge.com",
+      "img": "/assets/2025/01/cosmic-lounge-2.png",
+      "hq": [
+        "Finland"
+      ],
+      "vertical": [
+        "Gaming"
+      ]
+    },
+    {
+      "id": "2047",
+      "title": "Creature Comforts",
+      "description": "Vet clinics on subscription, in the UK.",
+      "href": "https://www.creaturecomforts.co.uk",
+      "img": "/assets/2025/01/creature-comforts.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "5829",
+      "title": "Curvestone",
+      "description": "Generative AI workflow builder for regulated industries",
+      "href": "https://www.curvestone.io",
+      "img": "/assets/2026/07/ChatGPT-Image-Jul-6-2026-10_48_16-AM.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "B2B Saas",
+        "Fintech"
+      ]
+    },
+    {
+      "id": "2051",
+      "title": "Cuvama",
+      "description": "The platform that makes it easy for B2B salespeople to sell on customer value, not product features.",
+      "href": "https://cuvama.com",
+      "img": "/assets/2025/01/cuvama.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "B2B Saas"
+      ]
+    },
+    {
+      "id": "2052",
+      "title": "Dubme.io",
+      "description": "A platform tailored to digital creators and media companies that offers dubbing for audiovisual content.",
+      "href": "https://dubme.io",
+      "img": "/assets/2025/01/dubme.png",
+      "hq": [
+        "Spain"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "5831",
+      "title": "Emerald",
+      "description": "A health membership: screenings, a GP and one plan built from your data.",
+      "href": "https://withemerald.com/",
+      "img": "/assets/2026/07/ChatGPT-Image-Jul-6-2026-10_50_59-AM.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Health Tech"
+      ]
+    },
+    {
+      "id": "2050",
+      "title": "Five Lives",
+      "description": "Brain health app helping users reduce dementia risk through lifestyle improvements.",
+      "href": "https://www.fivelives.health",
+      "img": "/assets/2025/01/five-lives.png",
+      "hq": [
+        "France"
+      ],
+      "vertical": [
+        "Health Tech"
+      ]
+    },
+    {
+      "id": "5825",
+      "title": "GeoSurge",
+      "description": "Generative Engine Optimisation tooling for enterprise brand visibility.",
+      "href": "https://geosurge.ai",
+      "img": "/assets/2026/07/ChatGPT-Image-Jul-6-2026-10_38_49-AM.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "B2B Saas",
+        "Software Tools"
+      ]
+    },
+    {
+      "id": "2026",
+      "title": "Habi",
+      "description": "Real estate technology platform that uses data to help people buy, sell, and finance homes quickly.",
+      "href": "https://habi.co/",
+      "img": "/assets/2025/01/ChatGPT-Image-Jul-6-2026-10_58_31-AM.png",
+      "hq": [
+        "Colombia"
+      ],
+      "vertical": [
+        "Prop Tech"
+      ]
+    },
+    {
+      "id": "2056",
+      "title": "Homli",
+      "description": "Tech-enabled brokerage helping Greek & Spanish consumers and large-scale owners buy, sell & rent real estate.",
+      "href": "https://thehomli.com/en-gr",
+      "img": "/assets/2025/01/homli.png",
+      "hq": [
+        "Greece"
+      ],
+      "vertical": [
+        "Prop Tech"
+      ]
+    },
+    {
+      "id": "2028",
+      "title": "Howbout",
+      "description": "The social calendar for making plans with friends.",
+      "href": "https://howbout.app/?shortlink=linkedin&c=LinkedIn%20Button&pid=Social_linkedin&af_xp=social&source_caller=ui",
+      "img": "/assets/2025/01/howbout.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "2059",
+      "title": "Numia",
+      "description": "Manages customer journeys by integrating online & offline, combining AI automation with a human touch.",
+      "href": "https://debmedia.com",
+      "img": "/assets/2025/01/numia-2.png",
+      "hq": [
+        "Argentina"
+      ],
+      "vertical": [
+        "Software Tools"
+      ]
+    },
+    {
+      "id": "2053",
+      "title": "OSCAR",
+      "description": "An on-demand home services app for repair, cleaning, and laundry services.",
+      "href": "https://oscar-app.com",
+      "img": "/assets/2025/01/oscar.png",
+      "hq": [
+        "Portugal"
+      ],
+      "vertical": [
+        "Marketplace"
+      ]
+    },
+    {
+      "id": "5827",
+      "title": "Pitz",
+      "description": "AI-powered operating system for auto repair shops.",
+      "href": "https://www.pitz.com.mx/",
+      "img": "/assets/2026/07/ChatGPT-Image-Jul-6-2026-10_42_56-AM.png",
+      "hq": [
+        "Mexico"
+      ],
+      "vertical": [
+        "B2B Saas",
+        "Software Tools"
+      ]
+    },
+    {
+      "id": "2029",
+      "title": "Stitch",
+      "description": "Software improving patient experience in stage 2 & 3 clinical trials for better patient journeys.",
+      "href": "https://www.stitchhealth.co",
+      "img": "/assets/2025/01/stitch.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Health Tech",
+        "Software Tools"
+      ]
+    },
+    {
+      "id": "2055",
+      "title": "Supersolid",
+      "description": "A mobile game studio based in the UK and the creators of games like Food Street, Home Street or Snake Rivals.",
+      "href": "https://supersolid.com",
+      "img": "/assets/2025/01/supersolid.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Gaming"
+      ]
+    },
+    {
+      "id": "5833",
+      "title": "Trackit",
+      "description": "Operating system for race car maintenance and compliance.",
+      "href": "https://www.gettrackit.com/",
+      "img": "/assets/2026/07/ChatGPT-Image-Jul-6-2026-10_53_44-AM.png",
+      "hq": [
+        "USA"
+      ],
+      "vertical": [
+        "B2B Saas",
+        "Software Tools"
+      ]
+    },
+    {
+      "id": "2027",
+      "title": "Volta",
+      "description": "A video tool allowing music (live and asynchronous) to affect virtual environments in 2D, XR and VR.",
+      "href": "https://volta-xr.com",
+      "img": "/assets/2025/01/volta.png",
+      "hq": [
+        "United Kingdom"
+      ],
+      "vertical": [
+        "Consumer Tech"
+      ]
+    },
+    {
+      "id": "2058",
+      "title": "Worky",
+      "description": "HR & Payroll platform helping Mexican companies digitize processes & simplify HR operations.",
+      "href": "https://www.worky.mx",
+      "img": "/assets/2025/01/worky.png",
+      "hq": [
+        "Mexico"
+      ],
+      "vertical": [
+        "HR Tech"
+      ]
+    },
+    {
+      "id": "2054",
+      "title": "Ximple",
+      "description": "Finance & support platform for direct sellers of consumer brands in Latin America.",
+      "href": "https://ximple.co",
+      "img": "/assets/2025/01/ximple.png",
+      "hq": [
+        "Mexico"
+      ],
+      "vertical": [
+        "Fintech"
+      ]
+    }
+  ]
+}

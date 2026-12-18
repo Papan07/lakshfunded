@@ -1,0 +1,86 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model Partner {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  name        String
+  description String?
+  category    String?
+  hq          String?
+  logoUrl     String?
+  websiteUrl  String?
+  featured    Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+  deals       Deal[]
+
+  @@index([category])
+}
+
+model Deal {
+  id              String      @id @default(cuid())
+  slug            String      @unique
+  title           String
+  description     String
+  category        String
+  originalPrice   Decimal?    @db.Decimal(10, 2)
+  discountedPrice Decimal?    @db.Decimal(10, 2)
+  currency        String      @default("USD")
+  discountLabel   String?
+  promoCode       String?
+  affiliateUrl    String
+  featured        Boolean     @default(false)
+  active          Boolean     @default(true)
+  partnerId       String
+  partner         Partner     @relation(fields: [partnerId], references: [id], onDelete: Cascade)
+  clicks          DealClick[]
+  createdAt       DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+
+  @@index([category, active])
+  @@index([partnerId])
+}
+
+model DealClick {
+  id        String   @id @default(cuid())
+  dealId    String
+  deal      Deal     @relation(fields: [dealId], references: [id], onDelete: Cascade)
+  referrer  String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  @@index([dealId])
+}
+
+model NewsletterSubscriber {
+  id              String   @id @default(cuid())
+  email           String   @unique
+  agreedToPrivacy Boolean  @default(true)
+  createdAt       DateTime @default(now())
+}
+
+model ContactSubmission {
+  id              String   @id @default(cuid())
+  founderNames    String
+  email           String
+  startupName     String
+  companyStage    String?
+  description     String
+  industry        String?
+  g2m             String?
+  location        String?
+  seekingToRaise  String?
+  capitalRaised   String?
+  websiteUrl      String?
+  deckLink        String?
+  agreedToPrivacy Boolean  @default(true)
+  createdAt       DateTime @default(now())
+}
