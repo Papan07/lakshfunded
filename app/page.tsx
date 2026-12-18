@@ -1,9 +1,21 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { HomeHeroSection } from "@/components/HomeHero";
 import { Reveal } from "@/components/Reveal";
 import { TestimonialCarousel } from "@/components/TestimonialCarousel";
 import { TeamCarousel } from "@/components/TeamCarousel";
 import { TypewriterStatements } from "@/components/TypewriterStatements";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "Lakshfunded | Exclusive Course Discounts Platform",
+  },
+  description:
+    "Lakshfunded partners directly with educational companies and online course providers to bring students exclusive course discounts and official promo offers.",
+  alternates: {
+    canonical: "https://www.lakshfunded.com",
+  },
+};
 
 export default function HomePage() {
   return (
@@ -21,10 +33,10 @@ export default function HomePage() {
 
             <Reveal variant="anim2" delay={80}>
               <p className="mt-[14px] max-w-[752px] font-sans text-[18px] font-light leading-[1.5em] text-[#444444] min-[481px]:text-[20px] min-[801px]:text-[22px] min-[1025px]:mt-[16px] min-[1025px]:max-w-[812px] min-[1025px]:text-[clamp(20px,1.75vw,26px)] min-[1201px]:max-w-[854px] min-[1367px]:max-w-[903px] min-[1900px]:max-w-[59%] min-[1900px]:text-[1.7vw] min-[1900px]:leading-[1.3em]">
-                Instead of relying only on influencers, we collaborate directly
-                with educational companies and course providers so students and
-                learners can purchase online courses at exclusive discounted
-                prices.
+                At Lakshfunded, instead of relying only on influencers, we
+                collaborate directly with educational companies and course
+                providers so students and learners can purchase online courses
+                at exclusive discounted prices.
               </p>
             </Reveal>
           </div>
