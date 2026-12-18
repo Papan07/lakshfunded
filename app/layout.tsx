@@ -21,15 +21,16 @@ const montserrat = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.lakshfunded.com"),
   title: {
     default: "Home | Lakshfunded",
     template: "%s | Lakshfunded",
   },
   description:
     "Lakshfunded is an exclusive course discounts platform connecting students and learners directly with educational companies for special discounted prices.",
-  icons: {
-    icon: "/assets/2025/02/favicon-orange.png",
-    apple: "/assets/2025/02/favicon-orange.png",
+  openGraph: {
+    siteName: "Lakshfunded",
+    type: "website",
   },
 };
 
