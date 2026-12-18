@@ -4,7 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ScrollProgressBar } from "@/components/ScrollProgressBar";
-import { LaunchRibbonIntro } from "@/components/LaunchRibbonIntro";
+import { KineticGridIntro } from "@/components/KineticGridIntro";
 
 const inter = localFont({
   src: "../public/fonts/inter-normal-latin.woff2",
@@ -40,7 +40,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${inter.variable} ${montserrat.variable} h-full`}
     >
       <body className="flex min-h-full flex-col bg-[#FCF8EE] text-[#1D1D1B]">
-        <LaunchRibbonIntro />
+        <KineticGridIntro />
         <ScrollProgressBar />
         <SiteHeader />
         <main id="content" className="flex-1">

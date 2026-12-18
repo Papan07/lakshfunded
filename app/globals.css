@@ -528,189 +528,10 @@ body {
 }
 
 /* ============================================================================
-   Grand Launch Ribbon-Cutting Intro Animation (Single Left-to-Right Ribbon)
+   Kinetic Modular Grid Intro Animation (Website Palette on #FCF8EE)
    ============================================================================ */
-@keyframes launchRibbonSweepAcross {
-  0% {
-    clip-path: inset(-40px 100% -40px 0);
-  }
-  20%, 100% {
-    clip-path: inset(-40px -20% -40px -20%);
-  }
-}
-
-@keyframes launchRibbonLeftSnap {
-  0%, 36% {
-    transform: translateX(0) rotate(0deg);
-    opacity: 1;
-  }
-  68% {
-    transform: translateX(-16vw) translateY(24px) rotate(-11deg);
-    opacity: 0.95;
-  }
-  90%, 100% {
-    transform: translateX(-34vw) translateY(58px) rotate(-18deg);
-    opacity: 0;
-  }
-}
-
-@keyframes launchRibbonRightSnap {
-  0%, 36% {
-    transform: translateX(0) rotate(0deg);
-    opacity: 1;
-  }
-  68% {
-    transform: translateX(16vw) translateY(24px) rotate(11deg);
-    opacity: 0.95;
-  }
-  90%, 100% {
-    transform: translateX(34vw) translateY(58px) rotate(18deg);
-    opacity: 0;
-  }
-}
-
-@keyframes launchCurlReveal {
-  0%, 35% {
-    opacity: 0;
-    transform: scale(0.6);
-  }
-  42%, 74% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  92%, 100% {
-    opacity: 0;
-    transform: scale(0.92);
-  }
-}
-
-@keyframes launchBowLaunch {
-  0%, 10% {
-    opacity: 0;
-    transform: scale(0.65);
-  }
-  22% {
-    opacity: 1;
-    transform: scale(1.06);
-  }
-  28%, 36% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  48% {
-    opacity: 1;
-    transform: translateY(-10px) scale(1.04) rotate(-4deg);
-  }
-  72% {
-    opacity: 0.9;
-    transform: translate(16vw, 24px) scale(0.94) rotate(14deg);
-  }
-  92%, 100% {
-    opacity: 0;
-    transform: translate(28vw, 60px) scale(0.8) rotate(22deg);
-  }
-}
-
-@keyframes launchScissorsMove {
-  0%, 12% {
-    opacity: 0;
-    transform: translate(105px, 65px) scale(0.85) rotate(-14deg);
-  }
-  26% {
-    opacity: 1;
-    transform: translate(56px, 8px) scale(1) rotate(-4deg);
-  }
-  37% {
-    opacity: 1;
-    transform: translate(34px, 0px) scale(1.05) rotate(0deg);
-  }
-  48% {
-    opacity: 1;
-    transform: translate(28px, 0px) scale(1) rotate(0deg);
-  }
-  68%, 100% {
-    opacity: 0;
-    transform: translate(55px, -36px) scale(0.9) rotate(8deg);
-  }
-}
-
-@keyframes launchBladeTopSnip {
-  0%, 28% {
-    transform: rotate(22deg);
-  }
-  37% {
-    transform: rotate(-2deg);
-  }
-  46%, 100% {
-    transform: rotate(6deg);
-  }
-}
-
-@keyframes launchBladeBottomSnip {
-  0%, 28% {
-    transform: rotate(-22deg);
-  }
-  37% {
-    transform: rotate(2deg);
-  }
-  46%, 100% {
-    transform: rotate(-6deg);
-  }
-}
-
-@keyframes launchSnipRing {
-  0%, 34% {
-    opacity: 0;
-    transform: scale(0.2);
-  }
-  40% {
-    opacity: 0.9;
-    transform: scale(0.8);
-  }
-  62%, 100% {
-    opacity: 0;
-    transform: scale(2.2);
-  }
-}
-
-@keyframes launchConfettiBurst {
-  0% {
-    opacity: 0;
-    transform: translate(0, 0) scale(0.4) rotate(0deg);
-  }
-  20% {
-    opacity: 1;
-  }
-  75% {
-    opacity: 1;
-    transform: translate(var(--cx), var(--cy)) scale(1.1) rotate(var(--crot));
-  }
-  100% {
-    opacity: 0;
-    transform: translate(var(--cx), calc(var(--cy) + 34px)) scale(0.75) rotate(var(--crot));
-  }
-}
-
-@keyframes launchCurtainTopOpen {
-  0%, 66% {
-    transform: translateY(0%);
-  }
-  100% {
-    transform: translateY(-105%);
-  }
-}
-
-@keyframes launchCurtainBottomOpen {
-  0%, 66% {
-    transform: translateY(0%);
-  }
-  100% {
-    transform: translateY(105%);
-  }
-}
-
-@keyframes launchOverlayFade {
-  0%, 76% {
+@keyframes kineticOverlayExit {
+  0%, 78% {
     opacity: 1;
   }
   100% {
@@ -719,93 +540,131 @@ body {
   }
 }
 
-.launch-intro-overlay {
-  animation: launchOverlayFade 2.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-curtain-top {
-  animation: launchCurtainTopOpen 0.9s cubic-bezier(0.65, 0, 0.35, 1) 1.85s forwards;
-}
-
-.launch-curtain-bottom {
-  animation: launchCurtainBottomOpen 0.9s cubic-bezier(0.65, 0, 0.35, 1) 1.85s forwards;
-}
-
-.launch-ribbon-sweep {
-  animation: launchRibbonSweepAcross 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-ribbon-left {
-  animation: launchRibbonLeftSnap 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-ribbon-right {
-  animation: launchRibbonRightSnap 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-curl-left,
-.launch-curl-right {
-  animation: launchCurlReveal 2.7s ease-out forwards;
-}
-
-.launch-satin-bow {
-  opacity: 0;
-  animation: launchBowLaunch 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-scissors-wrap {
-  opacity: 0;
-  animation: launchScissorsMove 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-blade-top {
-  transform-origin: 78px 70px;
-  animation: launchBladeTopSnip 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-blade-bottom {
-  transform-origin: 78px 70px;
-  animation: launchBladeBottomSnip 2.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.launch-snip-ring {
-  opacity: 0;
-  animation: launchSnipRing 2.7s ease-out forwards;
-}
-
-.launch-confetti-piece {
-  opacity: 0;
-  animation: launchConfettiBurst 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-@keyframes launchIntroTextFade {
+@keyframes kineticBrandLabelFade {
   0% {
     opacity: 0;
-    transform: translateY(10px);
+    transform: translateY(8px);
   }
-  16%, 68% {
+  20%, 78% {
     opacity: 1;
     transform: translateY(0px);
   }
-  88%, 100% {
+  100% {
     opacity: 0;
-    transform: translateY(-12px);
+    transform: translateY(-6px);
   }
 }
 
-.launch-intro-header {
-  opacity: 0;
-  animation: launchIntroTextFade 2.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+@keyframes kMove1 {
+  0%   { opacity: 0; transform: translate(-28px, 0px) scaleX(0.7); }
+  20%  { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
+  45%  { transform: translate(14px, 0px) scaleX(1.06); }
+  70%  { transform: translate(-6px, 4px) scaleX(0.95); }
+  90%, 100% { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
 }
 
-.launch-intro-tagline {
-  opacity: 0;
-  animation: launchIntroTextFade 2.65s cubic-bezier(0.22, 1, 0.36, 1) 120ms forwards;
+@keyframes kMove2 {
+  0%   { opacity: 0; transform: translate(28px, 0px) scaleX(0.7); }
+  22%  { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
+  48%  { transform: translate(-12px, 5px) scaleX(0.92); }
+  74%  { transform: translate(8px, -4px) scaleX(1.05); }
+  92%, 100% { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
 }
+
+@keyframes kMove3 {
+  0%   { opacity: 0; transform: translate(0px, -36px) scaleY(0.7); }
+  24%  { opacity: 1; transform: translate(0px, 0px) scaleY(1); }
+  50%  { transform: translate(0px, 16px) scaleY(0.94); }
+  76%  { transform: translate(0px, -12px) scaleY(1.04); }
+  94%, 100% { opacity: 1; transform: translate(0px, 0px) scaleY(1); }
+}
+
+@keyframes kMove4 {
+  0%   { opacity: 0; transform: translate(0px, 32px) scaleY(0.7); }
+  22%  { opacity: 1; transform: translate(0px, 0px) scaleY(1); }
+  48%  { transform: translate(0px, -14px) scaleY(1.05); }
+  74%  { transform: translate(0px, 12px) scaleY(0.93); }
+  92%, 100% { opacity: 1; transform: translate(0px, 0px) scaleY(1); }
+}
+
+@keyframes kMove5 {
+  0%   { opacity: 0; transform: translate(-20px, -14px) scale(0.8); }
+  24%  { opacity: 1; transform: translate(0px, 0px) scale(1); }
+  52%  { transform: translate(24px, 0px) scaleX(1.08); }
+  78%  { transform: translate(-8px, 0px) scaleX(0.96); }
+  94%, 100% { opacity: 1; transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes kMove6 {
+  0%   { opacity: 0; transform: scale(0.2); }
+  22%  { opacity: 1; transform: scale(1.15); }
+  48%  { transform: translate(18px, -10px) scale(1); }
+  74%  { transform: translate(-6px, 8px) scale(1.08); }
+  92%, 100% { opacity: 1; transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes kMove7 {
+  0%   { opacity: 0; transform: translate(24px, 10px) scaleX(0.75); }
+  25%  { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
+  52%  { transform: translate(-18px, 0px) scaleX(0.92); }
+  78%  { transform: translate(10px, -4px) scaleX(1.04); }
+  94%, 100% { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
+}
+
+@keyframes kMove8 {
+  0%   { opacity: 0; transform: translateY(24px) scale(0.3); }
+  24%  { opacity: 1; transform: translateY(0px) scale(1.1); }
+  46%  { transform: translateY(-14px) scale(1); }
+  72%  { transform: translate(12px, 0px) scale(1.06); }
+  92%, 100% { opacity: 1; transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes kMove9 {
+  0%   { opacity: 0; transform: translateY(24px) scale(0.3); }
+  28%  { opacity: 1; transform: translateY(0px) scale(1.1); }
+  52%  { transform: translateY(-14px) scale(1); }
+  76%  { transform: translate(-12px, 0px) scale(1.06); }
+  94%, 100% { opacity: 1; transform: translate(0px, 0px) scale(1); }
+}
+
+@keyframes kMove10 {
+  0%   { opacity: 0; transform: translate(30px, 18px) scaleX(0.75); }
+  26%  { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
+  54%  { transform: translate(-18px, -4px) scaleX(1.06); }
+  80%  { transform: translate(10px, 2px) scaleX(0.96); }
+  94%, 100% { opacity: 1; transform: translate(0px, 0px) scaleX(1); }
+}
+
+.kinetic-intro-overlay {
+  animation: kineticOverlayExit 2.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.kinetic-brand-label {
+  opacity: 0;
+  animation: kineticBrandLabelFade 2.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.k-part {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+
+.k-part-1  { animation: kMove1  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 40ms forwards; }
+.k-part-2  { animation: kMove2  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 80ms forwards; }
+.k-part-3  { animation: kMove3  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 120ms forwards; }
+.k-part-4  { animation: kMove4  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 100ms forwards; }
+.k-part-5  { animation: kMove5  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 140ms forwards; }
+.k-part-6  { animation: kMove6  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 160ms forwards; }
+.k-part-7  { animation: kMove7  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 180ms forwards; }
+.k-part-8  { animation: kMove8  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 200ms forwards; }
+.k-part-9  { animation: kMove9  2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 230ms forwards; }
+.k-part-10 { animation: kMove10 2.4s cubic-bezier(0.34, 1.35, 0.64, 1) 250ms forwards; }
 
 @media (prefers-reduced-motion: reduce) {
 
-  .launch-intro-overlay {
+  .kinetic-intro-overlay {
     display: none !important;
   }
 
